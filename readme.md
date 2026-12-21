@@ -33,4 +33,4 @@ A dark-mode synth drum pad built with vanilla HTML, CSS, and JavaScript using th
 \- Vanilla JavaScript (Web Audio API \& Keyboard Events)
 
 
-
+[click to view](https://minshida-latheef.github.io/js-drum-pad/)
