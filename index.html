@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BeatBox | Web Audio Drum Pad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>BeatBox</h1>
+    <p class="subtitle">Click a pad or press keys <strong>A – H</strong></p>
+
+    <div class="pads">
+      <button class="pad" data-key="a" data-sound="kick">
+        <kbd>A</kbd>
+        <span>Kick</span>
+      </button>
+      <button class="pad" data-key="s" data-sound="snare">
+        <kbd>S</kbd>
+        <span>Snare</span>
+      </button>
+      <button class="pad" data-key="d" data-sound="hihat">
+        <kbd>D</kbd>
+        <span>Hi-Hat</span>
+      </button>
+      <button class="pad" data-key="f" data-sound="tom">
+        <kbd>F</kbd>
+        <span>Tom</span>
+      </button>
+      <button class="pad" data-key="g" data-sound="clap">
+        <kbd>G</kbd>
+        <span>Clap</span>
+      </button>
+      <button class="pad" data-key="h" data-sound="bell">
+        <kbd>H</kbd>
+        <span>Synth</span>
+      </button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
